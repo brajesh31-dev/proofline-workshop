@@ -1,0 +1,11 @@
+name: Proofing workshop issue
+description: Report a reproducible interaction or accessibility problem in the app
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Include fictional fixture, browser/viewport, steps, expected and actual result. No personal data or real organization complaints.
+    validations:
+      required: true
