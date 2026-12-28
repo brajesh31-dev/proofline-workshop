@@ -1,0 +1,9 @@
+# Security
+
+Proofline is a static fictional evidence workbook, not a live website scanner, organization reviewer, personal access profile, reporting or legal assessment service. There is no account, location, data upload, backend, API token, analytics, clipboard import, third-party runtime service or external submission. The primary boundaries are the same-origin fixture file, bounded hex text inputs, numeric contrast calculations, DOM rendering, page-local records and CI supply chain.
+
+The fixture loader validates the synthetic flag, fixed IDs, bounded labels and enumerations. Colors must be opaque six-digit hex values before display or saving. Invalid input is rejected and proof creation disabled. The SVG uses validated color attributes and fixed geometry. All fixture text and evidence output is assigned with textContent; no HTML evaluation, arbitrary URL fetch or external page parsing is implemented. The CSP constrains script/style/image/connection origins and rejects object and form actions and base rewrites. Hosting-layer headers are controlled by the host; no unsupported security guarantee is asserted.
+
+Verification workflows pin action commits, use read-only repository checkout without persisted credentials, install a pinned QA library with scripts disabled and test existing hosted Chrome. The main-only Pages job receives Pages/OIDC permissions. CodeQL definitions analyze JavaScript and Actions; an actual clean hosted result must be verified. No release workflow or registry action is configured.
+
+Report vulnerabilities privately using repository vulnerability reporting if enabled; otherwise request a private communication path rather than sharing exploit details or personal data publicly. Include affected revision, narrow reproduction and impact. Do not scan or test systems without permission. Static and model checks are targeted tests, not a security guarantee or accessibility certification.
