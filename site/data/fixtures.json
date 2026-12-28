@@ -1,0 +1,5 @@
+{"schema":"proofline-fixtures-v1","synthetic":true,"fixtures":[
+{"id":"library","title":"Fictional reading room","description":"A mock reading-room reservation card, not an actual library service.","foreground":"#a59b87","background":"#f6f1e8","visibleLabel":"Reserve a book","nameMode":"missing","statusMode":"color","headingMode":"skip","keyboardMode":"missing"},
+{"id":"gallery","title":"Fictional community gallery","description":"A mock gallery schedule card, not an actual organization.","foreground":"#4666a3","background":"#fff5d7","visibleLabel":"View gallery notes","nameMode":"different","statusMode":"text","headingMode":"ordered","keyboardMode":"missing"},
+{"id":"notice","title":"Fictional town notice","description":"A mock town bulletin, not a real public notice or city.","foreground":"#eeeeee","background":"#777777","visibleLabel":"Read workshop notice","nameMode":"matching","statusMode":"color","headingMode":"skip","keyboardMode":"present"}
+]}
