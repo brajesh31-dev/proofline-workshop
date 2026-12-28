@@ -1,0 +1,5 @@
+# Contributing
+
+Start with an observed model, usability, evidence or accessibility problem. Preserve the original fictional scope and explicit distinction between real mathematical contrast and synthetic metadata review. Do not add live target-site scanning, organization ratings, personal accessibility profiles, disability or location data, reporting to authorities, copied participant content, official marks, protected media or unsupported compliance conclusions. For a new check, cite the precise primary standard and define what is verified, what needs manual testing and how results are labeled.
+
+Keep the mathematical functions pure and test threshold comparisons at full precision. Repair algorithms need explicit search boundaries, tie rules and independently checked examples. Use native labelled controls and textual feedback. Test invalid color input, keyboard interactions, notebook/undo and responsive layout through the actual app, and report unavailable verification accurately. Do not create artificial issues, PRs, branches or inflated commits. Source-preview contributions do not grant redistribution or release rights.
