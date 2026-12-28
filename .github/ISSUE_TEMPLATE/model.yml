@@ -1,0 +1,11 @@
+name: Contrast or fixture rule concern
+description: Report a numerical mismatch or source interpretation problem
+title: "[Model]: "
+body:
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Provide exact synthetic pair and threshold, fixture mode, W3C reference and discrepancy. Do not submit an actual accessibility report.
+    validations:
+      required: true
