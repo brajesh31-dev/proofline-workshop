@@ -1,0 +1,13 @@
+# Accessibility of the workshop
+
+Proofline distinguishes the educational subject from its own working interface. The app provides a skip link, landmarks, descriptive heading hierarchy, visible and nested input labels, native select/text inputs and buttons, visible focus, and textual error and status announcements. The selected foreground/background values, ratio, threshold result and repair result are readable as text. The sample's SVG may show intentionally poor contrast, but it is explicitly illustrative, is hidden to assistive technology, and has no actionable content or essential instructions. The surrounding interface remains separate from these synthetic color choices. The original poster is decorative.
+
+The four metadata selectors describe hypothetical states; they never remove the actual editor's accessible names, status text, heading semantics or keyboard support. Finding cards communicate status in text (“Meets fixture rule” or “Review finding”), not only color. The before/current count is a live status, not a real-world accessibility score. The save controls become unavailable on invalid colors, duplicate proofs show explicit feedback, and evidence cards retain their full findings in text. Remove/clear/undo actions preserve useful focus. Source notes clarify the limits of metadata evaluation.
+
+## Review plan
+
+Tab through the skip link, fixture selector, color fields, contrast mode, repair action, metadata selects, reset/record controls and notebook filter/removal/undo. Use keyboard activation of the repair and verify its updated hex value. Introduce invalid hex and verify the announced error and record protection. Test a gray background with AAA normal threshold and confirm the no-suggestion state. Switch fixture or reset defaults; saved proofs should stay independent. Filter a notebook to an empty set, then restore and undo. Ensure focus does not become stranded.
+
+Check layout at 1280, 768, 390 and 320 CSS pixels and both motion modes. The proof cards and notebook grid stack with narrow screens, without intentionally hiding overflow. Verify at 200% zoom/text scaling and with screen readers. No autoplay or timed input is used; reduced motion disables smooth scrolling. Further manual contrast audit of surrounding real interface elements and assistive-technology review should precede any conformance claim. Numerical color tests cover only the selected pair, not every rendered pixel in the workshop.
+
+Local model/static tests passed; native browser tests are prepared but had no functioning local Chromium. No full WCAG conformance statement, certification, legal determination or real organization rating is made.
