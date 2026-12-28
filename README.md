@@ -36,7 +36,7 @@ python3 -m http.server 8000 --directory site
 
 Open http://localhost:8000. The app uses native ES modules and a bundled JSON fixture file, requiring a local HTTP origin. Direct file:// opening may not support either. No build step, credentials, account, external runtime library, third-party font, browser plugin, actual website scan or remote data source is needed. If the file is missing or invalid, the workspace remains hidden and an explicit retry appears.
 
-The intended canonical Pages URL is https://brajesh31-dev.github.io/proofline-workshop/. This is the planned URL, not evidence of actual deployment.
+The canonical public source preview is live at https://brajesh31-dev.github.io/proofline-workshop/.
 
 ## What the checks mean
 
@@ -86,7 +86,7 @@ CHROMIUM_PATH=/path/to/existing/chrome npm run test:browser
 
 Eleven Node/static tests passed. Checks cover color parsing, W3C anchor luminances, symmetry and range, the unrounded 4.5 boundary, a no-candidate threshold, independent enumeration for 216 foreground/background/threshold combinations, fixture metadata, immutable records and notebook bounds, duplicate/filter logic, local references, synthetic scope, CSP and canonical sitemap/404.
 
-The browser suite includes eight native responsive scenarios (1280, 768, 390 and 320 widths × normal/reduced motion), actual keyboard activation of the repair, invalid color recovery, declared metadata changes, proof snapshots, duplicate/filter/undo/clear, impossible AAA repair, changing fixtures, plus HTTP configuration error/retry and 404. Local Chromium was unavailable; browser execution remains **unverified locally**. No browser download or network workaround was attempted.
+The browser suite includes eight native responsive scenarios (1280, 768, 390 and 320 widths × normal/reduced motion), actual keyboard activation of the repair, invalid color recovery, declared metadata changes, proof snapshots, duplicate/filter/undo/clear, impossible AAA repair, changing fixtures, plus HTTP configuration error/retry and 404. Local Chromium was unavailable; browser execution remains **unverified locally**. No browser download or network workaround was attempted. At exact source commit `ced749182133644579ae64dacd671984115680ca`, [the hosted Pages and native browser workflow](https://github.com/brajesh31-dev/proofline-workshop/actions/runs/52230799471) and [CodeQL](https://github.com/brajesh31-dev/proofline-workshop/actions/runs/52230799452) passed. Direct public checks matched exact home, sitemap, robots, custom 404 and fictional fixture JSON bytes; an unknown route returned genuine HTTP 404. A live synthetic interaction verified #777777 on white measured 4.4781:1, below 4.5:1; applying #767676 produced 4.5422:1 and met the selected fixture threshold. All four actual open security alert lists were zero.
 
 The pinned GitHub Actions Pages workflow uses the existing runner's Chrome, installs only an explicitly versioned QA library, gates deployment on both suites and publishes only site/ on main. Pinned CodeQL workflow definitions analyze JavaScript and Actions. Actual scan findings and hosted checks must be verified separately. No release or registry workflow is present, no license grant is made, and source/preview authorization should not be mistaken for permission to release or redistribute.
 
